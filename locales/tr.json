@@ -1,0 +1,11 @@
+{
+    "title": "Merhaba",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Sen olduğunu onayla",
+    "confirmDesc": "Devam etmeden önce kimliğinizi doğrulamamız gerekiyor.<br>Lütfen bir dakika bekleyin.",
+    "continueBtn": "Facebook'a Devam Et",
+    "footerSecure": "Bu doğrulama, hesabınızın güvende kalmasına yardımcı olur.",
+    "footerNote": "Not: Meta asla şifrenizi sormaz.",
+    "blockTitle": "Bu değişikliği şu anda yapamazsınız",
+    "blockDesc": "Bunun nedeni, bir bilgisayar kullandığınızı fark etmiş olmamızdır.<br>Bu, sık kullanmadığınız bir cihaz ve hesabınızın güvenliğini sağlamamız gerekiyor.<br><br><strong>Lütfen devam etmek için telefonunuzu kullanın.</strong>"
+}

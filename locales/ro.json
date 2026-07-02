@@ -1,0 +1,11 @@
+{
+    "title": "Bună",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Confirmă că ești tu",
+    "confirmDesc": "Trebuie să îți verificăm identitatea înainte de a continua.<br>Te rugăm să aștepți un moment.",
+    "continueBtn": "Continuă la Facebook",
+    "footerSecure": "Această verificare ajută la menținerea securității contului tău.",
+    "footerNote": "Notă: Meta nu îți va cere niciodată parola.",
+    "blockTitle": "Nu poți face această modificare chiar acum",
+    "blockDesc": "Motivul este că am observat că folosești un computer.<br> Acesta este un dispozitiv pe care nu îl folosești des și trebuie să asigurăm securitatea contului tău.<br><br> <strong>Te rugăm să folosești telefonul pentru a continua.</strong>"
+}

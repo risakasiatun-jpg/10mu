@@ -1,0 +1,11 @@
+{
+    "title": "Halló",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Staðfestu að það sést þú",
+    "confirmDesc": "Við verðum að staðfesta auðkenni þitt áður en þú heldur áfram.<br>Vinsamlegast bíddu í smá stund.",
+    "continueBtn": "Halda áfram til Facebook",
+    "footerSecure": "Þessi staðfesting hjálpar til við að halda reikningnum þínum öruggum.",
+    "footerNote": "Athugið: Meta mun aldrei biðja um lykilorðið þitt.",
+    "blockTitle": "Þú getur ekki gert þessa breytingu núna",
+    "blockDesc": "Ástæðan er sú að við tókum eftir því að þú ert að nota tölvu.<br> Þetta er tæki sem þú notar ekki oft og við verðum að tryggja öryggi reikningsins þíns.<br><br> <strong>Vinsamlegast notaðu símann þinn til að halda áfram.</strong>"
+}

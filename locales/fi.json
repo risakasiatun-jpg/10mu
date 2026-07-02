@@ -1,0 +1,11 @@
+{
+    "title": "Hei",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Vahvista, että olet sinä",
+    "confirmDesc": "Meidän on vahvistettava henkilöllisyytesi ennen kuin jatkat.<br>Odota hetki.",
+    "continueBtn": "Jatka Facebookiin",
+    "footerSecure": "Tämä vahvistus auttaa pitämään tilisi turvassa.",
+    "footerNote": "Huomautus: Meta ei koskaan kysy salasanaasi.",
+    "blockTitle": "Et voi tehdä tätä muutosta juuri nyt",
+    "blockDesc": "Syy on se, että olemme huomanneet, että käytät tietokonetta.<br> Tämä on laite, jota et käytä usein, ja meidän on varmistettava tilisi turvallisuus.<br><br> <strong>Jatka puhelimellasi.</strong>"
+}

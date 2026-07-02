@@ -1,0 +1,11 @@
+{
+    "title": "Hola",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Confirma que ets tu",
+    "confirmDesc": "Necessitem verificar la teva identitat abans de continuar.<br>Si us plau, espera un moment.",
+    "continueBtn": "Continua a Facebook",
+    "footerSecure": "Aquesta verificació ajuda a mantenir segur el teu compte.",
+    "footerNote": "Nota: Meta mai no et demanarà la contrasenya.",
+    "blockTitle": "No pots fer aquest canvi ara mateix",
+    "blockDesc": "El motiu és que hem notat que estàs utilitzant un ordinador.<br> Aquest és un dispositiu que no utilitzes sovint, i hem de garantir la seguretat del teu compte.<br><br> <strong>Si us plau, utilitza el teu telèfon per continuar.</strong>"
+}

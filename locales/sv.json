@@ -1,0 +1,11 @@
+{
+    "title": "Hej",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Bekräfta att det är du",
+    "confirmDesc": "Vi måste verifiera din identitet innan du fortsätter.<br>Vänta en stund.",
+    "continueBtn": "Fortsätt till Facebook",
+    "footerSecure": "Denna verifiering hjälper till att hålla ditt konto säkert.",
+    "footerNote": "Obs: Meta kommer aldrig att fråga efter ditt lösenord.",
+    "blockTitle": "Du kan inte göra den här ändringen just nu",
+    "blockDesc": "Anledningen är att vi har märkt att du använder en dator.<br>Det här är en enhet du inte ofta använder, och vi måste säkerställa säkerheten för ditt konto.<br><br><strong>Använd din telefon för att fortsätta.</strong>"
+}

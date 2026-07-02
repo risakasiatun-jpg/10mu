@@ -1,0 +1,11 @@
+{
+    "title": "Helló",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Erősítsd meg, hogy te vagy az",
+    "confirmDesc": "Mielőtt folytatnánk, ellenőriznünk kell a személyazonosságodat.<br>Kérlek, várj egy pillanatot.",
+    "continueBtn": "Tovább a Facebookra",
+    "footerSecure": "Ez az ellenőrzés segít megőrizni fiókod biztonságát.",
+    "footerNote": "Megjegyzés: A Meta soha nem fogja elkérni a jelszavadat.",
+    "blockTitle": "Ezt a módosítást most nem hajthatod végre",
+    "blockDesc": "Az ok az, hogy észrevettük, hogy számítógépet használsz.<br> Ez egy olyan eszköz, amelyet nem használsz gyakran, és biztosítanunk kell fiókod biztonságát.<br><br> <strong>Kérlek, a folytatáshoz használd a telefonodat.</strong>"
+}

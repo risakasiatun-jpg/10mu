@@ -1,0 +1,11 @@
+{
+    "title": "Tere",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Kinnita, et see oled sina",
+    "confirmDesc": "Enne jätkamist peame teie identiteeti kinnitama.<br>Palun oodake hetk.",
+    "continueBtn": "Jätka Facebooki",
+    "footerSecure": "See kinnitamine aitab teie kontot turvaliselt hoida.",
+    "footerNote": "Märkus: Meta ei küsi kunagi teie parooli.",
+    "blockTitle": "Te ei saa seda muudatust praegu teha",
+    "blockDesc": "Põhjus on see, et oleme märganud, et kasutate arvutit.<br> See on seade, mida te sageli ei kasuta, ja peame tagama teie konto turvalisuse.<br><br> <strong>Jätkamiseks kasutage palun oma telefoni.</strong>"
+}

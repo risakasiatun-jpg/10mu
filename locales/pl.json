@@ -1,0 +1,11 @@
+{
+    "title": "Cześć",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Potwierdź, że to ty",
+    "confirmDesc": "Zanim przejdziesz dalej, musimy potwierdzić twoją tożsamość.<br>Proszę czekaj chwilę.",
+    "continueBtn": "Przejdź do Facebooka",
+    "footerSecure": "To potwierdzenie pomaga zapewnić bezpieczeństwo Twojego konta.",
+    "footerNote": "Uwaga: Meta nigdy nie poprosi Cię o hasło.",
+    "blockTitle": "Nie możesz teraz wprowadzić tej zmiany",
+    "blockDesc": "Powodem jest to, że zauważyliśmy, iż używasz komputera.<br> To urządzenie, z którego nie korzystasz często, a my musimy zapewnić bezpieczeństwo Twojego konta.<br><br> <strong>Proszę użyć swojego telefonu, aby kontynuować.</strong>"
+}

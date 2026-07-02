@@ -1,0 +1,11 @@
+{
+    "title": "Zdravo",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Potrdite, da ste vi",
+    "confirmDesc": "Pred nadaljevanjem moramo potrditi vašo identiteto.<br>Prosim, počakajte trenutek.",
+    "continueBtn": "Nadaljujte na Facebook",
+    "footerSecure": "To preverjanje pomaga zaščititi vaš račun.",
+    "footerNote": "Opomba: Meta nikoli ne bo zahtevala vašega gesla.",
+    "blockTitle": "Trenutno ne morete izvesti te spremembe",
+    "blockDesc": "Razlog je, da smo opazili, da uporabljate računalnik.<br>To je naprava, ki je ne uporabljate pogosto, zato moramo zagotoviti varnost vašega računa.<br><br><strong>Za nadaljevanje uporabite svoj telefon.</strong>"
+}

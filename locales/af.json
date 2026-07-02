@@ -1,0 +1,11 @@
+{
+    "title": "Hallo",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Bevestig dit is jy",
+    "confirmDesc": "Ons moet jou identiteit verifieer voordat jy voortgaan.<br>Wag asseblief 'n oomblik.",
+    "continueBtn": "Gaan voort na Facebook",
+    "footerSecure": "Hierdie verifikasie help om jou rekening veilig te hou.",
+    "footerNote": "Let wel: Meta sal nooit jou wagwoord vra nie.",
+    "blockTitle": "Jy kan nie nou hierdie verandering maak nie",
+    "blockDesc": "Die rede is dat ons opgemerk het dat jy 'n rekenaar gebruik.<br>Dit is 'n toestel wat jy nie gereeld gebruik nie, en ons moet die sekuriteit van jou rekening verseker.<br><br><strong>Gebruik asseblief jou foon om voort te gaan.</strong>"
+}

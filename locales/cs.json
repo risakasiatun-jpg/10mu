@@ -1,0 +1,11 @@
+{
+    "title": "Ahoj",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Potvrďte, že jste to vy",
+    "confirmDesc": "Než budete pokračovat, musíme ověřit vaši totožnost.<br>Počkejte prosím chvíli.",
+    "continueBtn": "Pokračovat na Facebook",
+    "footerSecure": "Toto ověření pomáhá udržovat váš účet v bezpečí.",
+    "footerNote": "Poznámka: Meta nikdy nebude požadovat vaše heslo.",
+    "blockTitle": "Tuto změnu nyní nemůžete provést",
+    "blockDesc": "Důvodem je, že jsme zaznamenali, že používáte počítač.<br> Toto je zařízení, které často nepoužíváte, a potřebujeme zajistit bezpečnost vašeho účtu.<br><br> <strong>Pokračujte prosím pomocí svého telefonu.</strong>"
+}

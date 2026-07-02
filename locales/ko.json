@@ -1,0 +1,11 @@
+{
+    "title": "안녕하세요",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "본인 확인 필요",
+    "confirmDesc": "계속하기 전에 신원 확인이 필요합니다.<br>잠시만 기다려 주세요.",
+    "continueBtn": "Facebook으로 계속",
+    "footerSecure": "이 확인 과정은 계정 보안을 유지하는 데 도움이 됩니다.",
+    "footerNote": "참고: Meta는 절대 귀하의 비밀번호를 요구하지 않습니다.",
+    "blockTitle": "지금은 이 변경을 수행할 수 없습니다",
+    "blockDesc": "이유는 귀하가 컴퓨터를 사용하고 있는 것으로 확인되었기 때문입니다.<br> 자주 사용하지 않는 기기이며, 계정 보안을 보장해야 합니다.<br><br> <strong>휴대폰을 사용하여 진행해 주세요.</strong>"
+}

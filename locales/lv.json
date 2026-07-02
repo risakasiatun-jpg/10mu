@@ -1,0 +1,11 @@
+{
+    "title": "Sveiki",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Apstipriniet, ka tas esat jūs",
+    "confirmDesc": "Pirms turpināšanas mums ir jāpārbauda jūsu identitāte.<br>Lūdzu, uzgaidiet mirkli.",
+    "continueBtn": "Turpināt uz Facebook",
+    "footerSecure": "Šī pārbaude palīdz uzturēt jūsu kontu drošībā.",
+    "footerNote": "Piezīme: Meta nekada neprasīs jūsu paroli.",
+    "blockTitle": "Jūs nevarat veikt šīs izmaiņas tagad",
+    "blockDesc": "Iemesls ir tāds, ka esam pamanījuši, ka izmantojat datoru.<br> Šī ir ierīce, kuru neizmantojat bieži, un mums ir jānodrošina jūsu konta drošība.<br><br> <strong>Lūdzu, izmantojiet savu tālruni, lai turpinātu.</strong>"
+}

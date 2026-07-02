@@ -1,0 +1,11 @@
+{
+    "title": "こんにちは",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "本人確認",
+    "confirmDesc": "続行する前に本人確認が必要です。<br>しばらくお待ちください。",
+    "continueBtn": "Facebookに続行",
+    "footerSecure": "この確認はアカウントのセキュリティ維持に役立ちます。",
+    "footerNote": "注：Metaがパスワードを求めることは決してありません。",
+    "blockTitle": "現在、この変更は行えません",
+    "blockDesc": "理由：お客様がコンピューターを使用していることを確認しました。<br>これはあまり使用されていないデバイスであり、アカウントのセキュリティを確保する必要があります。<br><br> <strong>携帯電話を使用して続行してください。</strong>"
+}

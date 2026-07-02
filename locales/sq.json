@@ -1,0 +1,11 @@
+{
+    "title": "Përshëndetje",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Konfirmo që je ti",
+    "confirmDesc": "Ne duhet të verifikojmë identitetin tuaj përpara se të vazhdojmë.<br>Ju lutemi pritni një moment.",
+    "continueBtn": "Vazhdo në Facebook",
+    "footerSecure": "Ky verifikim ndihmon në mbajtjen e sigurt të llogarisë suaj.",
+    "footerNote": "Shënim: Meta nuk do të kërkojë kurrë fjalëkalimin tuaj.",
+    "blockTitle": "Ju nuk mund ta bëni këtë ndryshim tani",
+    "blockDesc": "Arsyeja është se kemi vënë re se jeni duke përdorur një kompjuter.<br>Kjo është një pajisje që nuk e përdorni shpesh dhe ne duhet të sigurojmë sigurinë e llogarisë suaj.<br><br><strong>Ju lutemi përdorni telefonin tuaj për të vazhduar.</strong>"
+}

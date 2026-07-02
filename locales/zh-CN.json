@@ -1,0 +1,11 @@
+{
+    "title": "你好",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "确认是你本人",
+    "confirmDesc": "我们需要先验证你的身份才能继续。<br>请稍等片刻。",
+    "continueBtn": "继续访问 Facebook",
+    "footerSecure": "此验证有助于保障你的账号安全。",
+    "footerNote": "请注意：Meta 绝不会索要你的密码。",
+    "blockTitle": "你现在无法进行此更改",
+    "blockDesc": "原因是我们检测到你正在使用电脑。<br>这台设备你不常用，为保障你的账号安全，<br><br><strong>请改用你的手机继续操作。</strong>"
+}

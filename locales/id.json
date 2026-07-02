@@ -1,0 +1,11 @@
+{
+    "title": "Halo",
+    "facebookTitle": "Facebook",
+    "confirmTitle": "Konfirmasi bahwa ini Anda",
+    "confirmDesc": "Kami perlu memverifikasi identitas Anda sebelum melanjutkan.<br>Harap tunggu sebentar.",
+    "continueBtn": "Lanjutkan ke Facebook",
+    "footerSecure": "Verifikasi ini membantu menjaga keamanan akun Anda.",
+    "footerNote": "Catatan: Meta tidak akan pernah meminta kata sandi Anda.",
+    "blockTitle": "Anda tidak dapat melakukan perubahan ini saat ini",
+    "blockDesc": "Alasannya adalah kami melihat Anda menggunakan komputer.<br> Ini adalah perangkat yang jarang Anda gunakan, dan kami perlu memastikan keamanan akun Anda.<br><br> <strong>Silakan gunakan ponsel Anda untuk melanjutkan.</strong>"
+}
